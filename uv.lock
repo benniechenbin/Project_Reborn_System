@@ -618,7 +618,7 @@ wheels = [
 
 [[package]]
 name = "funasr"
-version = "1.4.28"
+version = "1.4.29"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "huggingface-hub", version = "0.36.2", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine == 'x86_64' and sys_platform == 'darwin'" },
@@ -654,9 +654,9 @@ dependencies = [
     { name = "umap-learn" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/30/d9/ce32cb1861e06f9f2e486c51fd440d6f0f748877145a2f409c5dcc653116/funasr-1.4.28.tar.gz", hash = "sha256:1631cd4d2e1541a779753a26058431f0d291db804da3a23dfcbb67464e091de4", size = 1094400, upload-time = "2026-11-21T09:14:37.933Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/01/aab164449d02ec2911b711963d97088c0eea4274a4636f30b8d38550fae0/funasr-1.4.29.tar.gz", hash = "sha256:c609d32e99cde2389c249fc11492057bfccf63a8c745b1c84f4af85259ea4edc", size = 1096580, upload-time = "2026-11-23T12:01:55.064Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/22/48/4d854d49822930987024e851be229908cb0e196582e310419369078fe2ba/funasr-1.4.28-py3-none-any.whl", hash = "sha256:fce3969e68edd714a1d94bb4f186af845344f2aa176d4a9de6022fd0ff676823", size = 1016346, upload-time = "2026-11-21T09:14:36.204Z" },
+    { url = "https://files.pythonhosted.org/packages/97/fc/80048d657335f8d049504186d9834fd08b5310c7ce2f6a03161d0a9d1889/funasr-1.4.29-py3-none-any.whl", hash = "sha256:3a9c233218c12fce95fb15717cc881c30a223877f5c6809e33256b1aa57c56e7", size = 1016596, upload-time = "2026-11-23T12:01:52.478Z" },
 ]
 
 [[package]]
